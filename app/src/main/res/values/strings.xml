@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">InvSantaSofiaApp</string>
+    <string name="welcome_title">BIENVENIDOS AL SISTEMA DE GESTIÓN DE INVENTARIOS DE\nUNIÓN TEMPORAL CIUDADELA SANTA SOFÍA</string>
+    <string name="subtitle">Puedes gestionar productos, registrar movimientos y consultar pedidos.</string>
+    <string name="login">Iniciar sesión</string>
+    <string name="register">Registrarse</string>
+    <string name="email">Correo</string>
+    <string name="password">Contraseña</string>
+    <string name="products">Productos</string>
+    <string name="save">Guardar</string>
+    <string name="update">Actualizar</string>
+    <string name="delete">Eliminar</string>
+    <string name="cancel">Cancelar</string>
+    <string name="name">Nombre</string>
+    <string name="price">Precio</string>
+    <string name="stock">Stock</string>
+</resources>

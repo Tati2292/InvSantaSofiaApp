@@ -1,0 +1,15 @@
+<resources>
+
+    <!-- Tema de la app -->
+    <style name="Theme.InvSantaSofiaApp" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/ss_primary</item>
+        <item name="colorOnPrimary">@color/ss_onPrimary</item>
+        <item name="colorSecondary">@color/ss_secondary</item>
+        <item name="colorOnSurface">@color/ss_onSurface</item>
+
+        <!-- Opcional: status/navigation bar -->
+        <item name="android:statusBarColor">@color/ss_primary</item>
+        <item name="android:navigationBarColor">@color/ss_primary</item>
+    </style>
+
+</resources>

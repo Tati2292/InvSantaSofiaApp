@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Fondo general (verde suave de tu sistema) -->
+    <color name="ss_background">#B3D4C0</color>
+
+    <!-- Primario (verde oscuro para botones) -->
+    <color name="ss_primary">#0F4A58</color>
+
+    <!-- Texto normal -->
+    <color name="ss_text">#000000</color>
+
+    <!-- Texto sobre primario (botones) -->
+    <color name="ss_onPrimary">#FFFFFF</color>
+
+    <!-- Superficies (cards/panels) y variantes útiles -->
+    <color name="ss_surface">#FFFFFF</color>
+    <color name="ss_onSurface">#1A1A1A</color>
+    <color name="ss_secondary">#4B8A7B</color>
+    <color name="ss_onSecondary">#FFFFFF</color>
+    <color name="ss_outline">#8FA9A0</color>
+</resources>
